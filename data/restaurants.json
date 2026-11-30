@@ -1,5 +1,5 @@
 {
-  "processed_message_count": 129,
+  "processed_message_count": 143,
   "restaurants": [
     {
       "id": "bogarts",
@@ -2787,6 +2787,319 @@
       "image_credit_url": "",
       "discord_message_ids": [
         "1571806341708644404"
+      ]
+    },
+    {
+      "id": "little-hanoi-egg-coffee-hcmc",
+      "name": "Little HaNoi Egg Coffee",
+      "country": "越南",
+      "area": "胡志明・分店待選",
+      "cuisine": "咖啡廳・蛋咖啡",
+      "price": "$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-11-24",
+      "location": "Little HaNoi Egg Coffee 胡志明市",
+      "note": "以河內風蛋咖啡為招牌的懷舊咖啡館，第一郡有 Yersin、Lê Lai 等多家分店；訊息搜尋的是 Lý Tự Trọng 一帶，但查不到該路段的分店，分店未定。",
+      "source": "https://share.google/pF4mBszSLubk9SOth",
+      "color": "saffron",
+      "verified": true,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Little%20Hanoi%20Egg%20Coffee%20Ho%20Chi%20Minh%20City",
+      "image_url": "",
+      "image_credit_url": "",
+      "discord_message_ids": [
+        "1574493634718466159"
+      ]
+    },
+    {
+      "id": "pizza-4ps-ben-thanh",
+      "name": "Pizza 4P's Bến Thành",
+      "country": "越南",
+      "area": "越南・胡志明市",
+      "cuisine": "日式義式披薩",
+      "price": "$$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-11-24",
+      "location": "8 Thủ Khoa Huân, Phường Bến Thành, Quận 1, Hồ Chí Minh",
+      "note": "日資披薩連鎖的濱城市場對面分店，主打自製起司披薩；營業到深夜，可電話或官網訂位。",
+      "source": "https://share.google/pu4bRmYnbAhPFQTge",
+      "color": "plum",
+      "verified": true,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Pizza%204P's%20B%E1%BA%BFn%20Th%C3%A0nh%2C%208%20Th%E1%BB%A7%20Khoa%20Hu%C3%A2n%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "image_url": "https://pizza4ps.com/wp-content/uploads/2023/07/Anh-man-hinh-2023-07-24-luc-19.14.54.png",
+      "image_credit_url": "https://pizza4ps.com/location/933",
+      "discord_message_ids": [
+        "1574493751303340033"
+      ]
+    },
+    {
+      "id": "tonzan-tonkatsu-luzhou",
+      "name": "豚讚日式豬排",
+      "country": "台灣",
+      "area": "新北・蘆洲",
+      "cuisine": "日式炸豬排",
+      "price": "$$",
+      "meal": "晚餐",
+      "author": "Kabifufu",
+      "date": "2026-11-24",
+      "location": "新北市蘆洲區永平街22號",
+      "note": "現點現炸的日式豬排定食，推塔塔豬排與炸蝦豬排丼；平日午餐只外帶，晚餐分兩輪且常六點前就額滿，要有排隊久候的心理準備。",
+      "source": "https://www.threads.com/@bajenny/post/DgFXuE3j6Wt?xmt=AQG04QyCKSoQlvCQVHeKrMTDuvgCm3LEaZ_W1uP1h2gvQ_0ezxLhXmpYQfYNvGPaC4hz9WZT&slof=1",
+      "color": "clay",
+      "verified": true,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%B1%9A%E8%AE%9A%E6%97%A5%E5%BC%8F%E8%B1%AC%E6%8E%92%20%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E6%B0%B8%E5%B9%B3%E8%A1%9722%E8%99%9F",
+      "image_url": "https://cdn.walkerland.com.tw/images/upload/poi/p157257/m91736/b9ebfd47c7036c890fce56366732d3da8d2e60a9.jpg",
+      "image_credit_url": "https://www.walkerland.com.tw/article/view/415687",
+      "discord_message_ids": [
+        "1574639586397651027",
+        "1574640633489129542"
+      ]
+    },
+    {
+      "id": "savoeur-ice-cream-taipei",
+      "name": "savœur 冰淇淋融化之前",
+      "country": "台灣",
+      "area": "台北・松山",
+      "cuisine": "冰淇淋甜點",
+      "price": "$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-11-24",
+      "location": "台北市松山區八德路三段74巷95號",
+      "note": "從桃園搬到台北的法式冰淇淋店，季節抹茶口味與抹茶酥甜筒很受歡迎；週一至週三公休，店名出自貼文照片招牌。",
+      "source": "https://www.threads.com/@chin__cheng/post/DgAcJqRmCrE?xmt=AQG03POtry-RGNDMmWMd5G_aAxYSr09rJ4s2ejte_t9vq1r0eD5W1iHA5UGXSM9Y2v0YOGM&slof=1",
+      "color": "matcha",
+      "verified": true,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=sav%C5%93ur%20%E5%86%B0%E6%B7%87%E6%B7%8B%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%B8%89%E6%AE%B574%E5%B7%B795%E8%99%9F",
+      "image_url": "",
+      "image_credit_url": "",
+      "discord_message_ids": [
+        "1574641117436059678"
+      ]
+    },
+    {
+      "id": "mcdonalds-japan-truffle-cheese-nuggets",
+      "name": "日本麥當勞 雞塊限定沾醬（松露起司・壽喜燒風）",
+      "country": "日本",
+      "area": "日本・分店待選",
+      "cuisine": "速食",
+      "price": "¥",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-11-24",
+      "location": "マクドナルド 日本",
+      "note": "日本麥當勞期間限定的松露起司與壽喜燒風味雞塊沾醬（約到 12 月下旬），15 塊雞塊同期特價；沾醬可另外加購，全日本分店都買得到（廣島等少數地區除外）。",
+      "source": "https://www.threads.com/@d__._._bzzz/post/DgFKUPqmKQ-?xmt=AQG0WhBvX6dx20FJlfGVblTkx9u9JNBBJMXA2U7_pePsiavmtU9D-F6_rimV325bORHZ0CTu&slof=1",
+      "color": "saffron",
+      "verified": true,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%20%E6%9D%B1%E4%BA%AC",
+      "image_url": "https://asset.watch.impress.co.jp/img/grw/docs/2157/239/20_l.jpg",
+      "image_credit_url": "https://gourmet.watch.impress.co.jp/docs/news/2157239.html",
+      "discord_message_ids": [
+        "1574641569737347112",
+        "1574992568498917376"
+      ]
+    },
+    {
+      "id": "star-kitchen-vietnam",
+      "name": "STAR KITCHEN",
+      "country": "越南",
+      "area": "越南・分店待選",
+      "cuisine": "伴手禮零食",
+      "price": "$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-11-24",
+      "location": "STAR KITCHEN 越南",
+      "note": "日本人經營的越南伴手禮品牌，有法國麵包脆餅、蝦味春捲脆片、腰果等，胡志明、河內、峴港都有門市且試吃大方；分店未定。",
+      "source": "https://www.threads.com/@livefreefromhere/post/DgHFIj_kvx0?xmt=AQG0-cANq3Cb2pLTa7coh7t9ZYXw9XzYker9zTmgOOeQbvwaKa00rGm72i8FpY8_3Qq5TCw&slof=1",
+      "color": "ocean",
+      "verified": true,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=STAR%20KITCHEN%20Vietnam%20gift%20shop",
+      "image_url": "https://static.wixstatic.com/media/5fd90e_81659448686e401ab39a368dd84ea5a7~mv2.jpg",
+      "image_credit_url": "https://www.starkitchen-vietnam-gift.com/en/hanoi-shop",
+      "discord_message_ids": [
+        "1574642825587458141",
+        "1576108959096643766"
+      ]
+    },
+    {
+      "id": "pho-huong-binh-vo-thi-sau",
+      "name": "Phở Hương Bình",
+      "country": "越南",
+      "area": "越南・胡志明市",
+      "cuisine": "越南河粉",
+      "price": "$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-11-25",
+      "location": "148 Võ Thị Sáu, Hồ Chí Minh",
+      "note": "1958 年開業的家族河粉老店，只賣雞肉與牛肉河粉兩種，獲米其林必比登推薦；出自一篇胡志明美食清單。",
+      "source": "https://www.threads.com/@1ggfood/post/DgIIGJmAdjQ?xmt=AQG0qSV6nYJyDL8LjS9dISZ1Mf64WYJ69CCpHPk_EP5N8kG1fHvXxTQg6Qh5KAYXxlo4yN0&slof=1",
+      "color": "matcha",
+      "verified": true,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20H%C6%B0%C6%A1ng%20B%C3%ACnh%2C%20148%20V%C3%B5%20Th%E1%BB%8B%20S%C3%A1u%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "image_url": "",
+      "image_credit_url": "",
+      "discord_message_ids": [
+        "1574963088287858751"
+      ]
+    },
+    {
+      "id": "pizza-4ps-hai-ba-trung",
+      "name": "Pizza 4P's Hai Bà Trưng",
+      "country": "越南",
+      "area": "越南・胡志明市",
+      "cuisine": "日式義式披薩",
+      "price": "$$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-11-25",
+      "location": "151B Hai Bà Trưng, Xuân Hòa, Hồ Chí Minh",
+      "note": "日資披薩連鎖的 Hai Bà Trưng 分店，食記最推辣蒜蝦披薩與帕瑪火腿布拉塔瑪格麗特；建議先訂位。",
+      "source": "https://www.threads.com/@eeeeeeeeeethen/post/DgJ4W0TD17t?xmt=AQG0CjKY03-orB8xorDbYcOAkJkidFaGQZ-SpC2aGJDj_3GzIudQoDIjTkR4a8Nx7uIVHDnO&slof=1",
+      "color": "plum",
+      "verified": true,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Pizza%204P's%20Hai%20B%C3%A0%20Tr%C6%B0ng%2C%20151B%20Hai%20B%C3%A0%20Tr%C6%B0ng%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "image_url": "https://pizza4ps.com/wp-content/uploads/2023/07/HBT_New-Space-21-2560x1706-1.jpg",
+      "image_credit_url": "https://pizza4ps.com/location/935",
+      "discord_message_ids": [
+        "1574963088287858751",
+        "1575096454190735502"
+      ]
+    },
+    {
+      "id": "bep-me-in-le-thanh-ton",
+      "name": "Bếp Mẹ Ỉn Lê Thánh Tôn",
+      "country": "越南",
+      "area": "越南・胡志明市",
+      "cuisine": "越南家常菜",
+      "price": "$$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-11-25",
+      "location": "136/9 Lê Thánh Tôn, Bến Thành, Hồ Chí Minh",
+      "note": "藏在濱城市場附近巷弄裡的越式家常菜餐廳，曾入選米其林必比登；出自一篇胡志明美食清單。",
+      "source": "https://www.threads.com/@1ggfood/post/DgIIGJmAdjQ?xmt=AQG0qSV6nYJyDL8LjS9dISZ1Mf64WYJ69CCpHPk_EP5N8kG1fHvXxTQg6Qh5KAYXxlo4yN0&slof=1",
+      "color": "clay",
+      "verified": true,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%BFp%20M%E1%BA%B9%20%E1%BB%88n%2C%20136%2F9%20L%C3%AA%20Th%C3%A1nh%20T%C3%B4n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "image_url": "",
+      "image_credit_url": "",
+      "discord_message_ids": [
+        "1574963088287858751"
+      ]
+    },
+    {
+      "id": "pho-hoa-pasteur",
+      "name": "Phở Hòa Pasteur",
+      "country": "越南",
+      "area": "越南・胡志明市",
+      "cuisine": "越南河粉",
+      "price": "$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-11-25",
+      "location": "260C Pasteur, Xuân Hòa, Hồ Chí Minh",
+      "note": "胡志明知名老字號河粉店，米其林必比登推薦；出自一篇胡志明美食清單。",
+      "source": "https://www.threads.com/@1ggfood/post/DgIIGJmAdjQ?xmt=AQG0qSV6nYJyDL8LjS9dISZ1Mf64WYJ69CCpHPk_EP5N8kG1fHvXxTQg6Qh5KAYXxlo4yN0&slof=1",
+      "color": "ocean",
+      "verified": true,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20H%C3%B2a%20Pasteur%2C%20260C%20Pasteur%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "image_url": "",
+      "image_credit_url": "",
+      "discord_message_ids": [
+        "1574963088287858751"
+      ]
+    },
+    {
+      "id": "banh-mi-huynh-hoa",
+      "name": "Bánh Mì Huỳnh Hoa",
+      "country": "越南",
+      "area": "越南・胡志明市",
+      "cuisine": "越南法國麵包",
+      "price": "$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-11-25",
+      "location": "26 Lê Thị Riêng, Bến Thành, Hồ Chí Minh",
+      "note": "料多實在的人氣法國麵包店，常大排長龍；認明 Lê Thị Riêng 本店。出自一篇胡志明美食清單。",
+      "source": "https://www.threads.com/@1ggfood/post/DgIIGJmAdjQ?xmt=AQG0qSV6nYJyDL8LjS9dISZ1Mf64WYJ69CCpHPk_EP5N8kG1fHvXxTQg6Qh5KAYXxlo4yN0&slof=1",
+      "color": "saffron",
+      "verified": true,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20M%C3%AC%20Hu%E1%BB%B3nh%20Hoa%2C%2026%20L%C3%AA%20Th%E1%BB%8B%20Ri%C3%AAng%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "image_url": "",
+      "image_credit_url": "",
+      "discord_message_ids": [
+        "1574963088287858751"
+      ]
+    },
+    {
+      "id": "man-moi-tao-dan",
+      "name": "Mặn Mòi Tao Đàn",
+      "country": "越南",
+      "area": "越南・胡志明市",
+      "cuisine": "越南家常菜",
+      "price": "$$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-11-25",
+      "location": "34 Võ Văn Tần, Hồ Chí Minh",
+      "note": "越式家常料理餐廳的 Tao Đàn 分店（位於二、三樓），可線上訂位；出自一篇胡志明美食清單。",
+      "source": "https://www.threads.com/@1ggfood/post/DgIIGJmAdjQ?xmt=AQG0qSV6nYJyDL8LjS9dISZ1Mf64WYJ69CCpHPk_EP5N8kG1fHvXxTQg6Qh5KAYXxlo4yN0&slof=1",
+      "color": "indigo",
+      "verified": true,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=M%E1%BA%B7n%20M%C3%B2i%20Tao%20%C4%90%C3%A0n%2C%2034%20V%C3%B5%20V%C4%83n%20T%E1%BA%A7n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "image_url": "",
+      "image_credit_url": "",
+      "discord_message_ids": [
+        "1574963088287858751"
+      ]
+    },
+    {
+      "id": "feiwu-ramen-dongao",
+      "name": "飛屋拉麵（乙姬水產）",
+      "country": "台灣",
+      "area": "宜蘭・東澳",
+      "cuisine": "日式拉麵・生魚片",
+      "price": "$$",
+      "meal": "午餐",
+      "author": "Kabifufu",
+      "date": "2026-11-25",
+      "location": "宜蘭縣蘇澳鎮東澳路135巷6號",
+      "note": "日籍店主在東澳經營的飛魚高湯拉麵，只開午餐、需事先網路預約且只收現金，推鹽味拉麵與飛魚天婦羅；貼文未寫店名，依地點與特色推論。",
+      "source": "https://www.threads.com/@helios1126_/post/DgFMULED1HB?xmt=AQG0w7-uJ9XVjEnfYdh-JRdj1C3nyCc9Q55EaHEl_zfFZXl-CY2jWTxqNIFicpG-cv3VdDxj&slof=1",
+      "color": "ocean",
+      "verified": true,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%A3%9B%E5%B1%8B%E6%8B%89%E9%BA%B5%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E8%98%87%E6%BE%B3%E9%8E%AE%E6%9D%B1%E6%BE%B3%E8%B7%AF135%E5%B7%B76%E8%99%9F",
+      "image_url": "https://media.walkerland.com.tw/wlk_media/thumbnail/images/upload/subject/2025/08/87dc5c02108b9229a6de538fb4b3ec1dc73b00b7-800x565.webp",
+      "image_credit_url": "https://www.walkerland.com.tw/subject/view/415832",
+      "discord_message_ids": [
+        "1574990109718085712"
+      ]
+    },
+    {
+      "id": "oanh-cua-nguyen-trai",
+      "name": "OANH CUA（Cua Miệt Thứ Không Dây）",
+      "country": "越南",
+      "area": "越南・胡志明市",
+      "cuisine": "螃蟹海鮮",
+      "price": "$$",
+      "meal": "全時段",
+      "author": "Obecne🐟🐟🦀🦀",
+      "date": "2026-11-29",
+      "location": "214/1 Nguyễn Trãi, Cầu Ông Lãnh, Hồ Chí Minh",
+      "note": "賣金甌螃蟹的海鮮店，可依大小挑蟹並代客料理（羅望子、蒜香奶油等），以外帶為主；建議下午早點去以免熱門尺寸賣完。",
+      "source": "https://maps.app.goo.gl/xURD21jzkhakEaya7?g_st=ic",
+      "color": "clay",
+      "verified": true,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=OANH%20CUA%2C%20214%2F1%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "image_url": "https://oanhcua.vn/wp-content/uploads/2026/07/5dfac693-8422-41d1-95a3-9fc9fece5b00.jpg",
+      "image_credit_url": "https://oanhcua.vn/",
+      "discord_message_ids": [
+        "1576620982632841466",
+        "1576621096613060718"
       ]
     }
   ],
