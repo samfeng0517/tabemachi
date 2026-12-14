@@ -1,5 +1,5 @@
 {
-  "processed_message_count": 143,
+  "processed_message_count": 168,
   "restaurants": [
     {
       "id": "bogarts",
@@ -99,7 +99,9 @@
       "image_url": "images/kinkan.webp",
       "image_credit_url": "https://www.instagram.com/reel/Db3NjRNzen5/",
       "color": "plum",
-      "discord_message_ids": []
+      "discord_message_ids": [
+        "1578345782791110686"
+      ]
     },
     {
       "id": "nonkiya",
@@ -2345,7 +2347,8 @@
       "image_credit_url": "https://www.chinatimes.com/realtimenews/20201231002053-260508",
       "color": "ocean",
       "discord_message_ids": [
-        "1559229085710942228"
+        "1559229085710942228",
+        "1577997264620752907"
       ]
     },
     {
@@ -2742,7 +2745,8 @@
       "image_url": "",
       "image_credit_url": "",
       "discord_message_ids": [
-        "1573670947179733192"
+        "1573670947179733192",
+        "1581436003879489567"
       ]
     },
     {
@@ -3099,7 +3103,471 @@
       "image_credit_url": "https://oanhcua.vn/",
       "discord_message_ids": [
         "1576620982632841466",
-        "1576621096613060718"
+        "1576621096613060718",
+        "1577992427669684305"
+      ]
+    },
+    {
+      "id": "banh-canh-cua-hoang-lan",
+      "name": "Bánh Canh Cua Hoàng Lan",
+      "country": "越南",
+      "area": "越南・胡志明市",
+      "cuisine": "越南螃蟹粗米麵湯",
+      "price": "$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-12-14",
+      "location": "484 Vĩnh Viễn, Phường 8, Quận 10, Hồ Chí Minh",
+      "note": "第十郡的老字號螃蟹粗米麵湯，料多有蟹鉗肉、蝦、魚漿與豬肉，可加點油條；價格親民、觀光客較少。",
+      "verified": true,
+      "source": "https://www.threads.com/@hubert0624/post/Dg4Au0smPTP?xmt=AQG0aWlVO3gInIvyAWW6Cw81tllRaL4G2FbqLzt27MqDvZHRSyG5fC5SiiMhkW-RqOCyaYs&slof=1",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=484%20V%C4%A9nh%20Vi%E1%BB%85n%2C%20Ph%C6%B0%E1%BB%9Dng%208%2C%20Qu%E1%BA%ADn%2010%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "image_url": "https://toplist.vn/images/800px/banh-canh-cua-hoang-lan-865737.jpg",
+      "image_credit_url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm",
+      "color": "saffron",
+      "discord_message_ids": [
+        "1581853029425221772"
+      ]
+    },
+    {
+      "id": "somei-sushi-komagome",
+      "name": "Somei Sushi（そめい寿司）",
+      "country": "日本",
+      "area": "東京・駒込",
+      "cuisine": "壽司",
+      "price": "¥",
+      "meal": "晚餐",
+      "author": "Kabifufu",
+      "date": "2026-12-08",
+      "location": "東京都豊島区駒込6-26-9",
+      "note": "駒込的平價町壽司，傍晚 17 點開門，食記約 ¥2,500 含味噌湯、CP 值高；日文店名寫法未能確認，出發前可再用地圖核對。",
+      "verified": true,
+      "source": "https://www.threads.com/@lai880218/post/DgpQzLyH8XY?xmt=AQG0pg3p6izIy47hO1XNC8q9ksoy-3mM3WJM4DlWSrDDVtUu6rWWGXkg3fasyb8hAkUWs0WG&slof=1",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Somei%20Sushi%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E9%A7%92%E8%BE%BC6-26-9",
+      "image_url": "",
+      "image_credit_url": "",
+      "color": "ocean",
+      "discord_message_ids": [
+        "1579658014040924180"
+      ]
+    },
+    {
+      "id": "nissin-winter-milk-seafood-noodle",
+      "name": "日清 カップヌードル 冬の濃厚ミルクシーフードヌードル",
+      "country": "日本",
+      "area": "日本・分店待選",
+      "cuisine": "泡麵（牛奶海鮮杯麵）",
+      "price": "¥",
+      "meal": "全時段",
+      "author": "Obecne🐟🐟🦀🦀",
+      "date": "2026-12-07",
+      "location": "7-Eleven 日本",
+      "note": "冬季限定的牛奶海鮮杯麵（2026-11-30 上市），用北海道牛乳脫脂奶粉，日本超商與超市都買得到；貼文只說是 7-11 的牛奶海鮮泡麵，品牌依冬季限定推論為日清。",
+      "verified": true,
+      "source": "https://www.threads.com/share/BAnaWnHnpA",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%BB%E3%83%96%E3%83%B3%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3%20%E6%97%A5%E6%9C%AC",
+      "image_url": "https://ascii.jp/img/2026/11/30/4558619/xl/2cef76888068a36c.jpg",
+      "image_credit_url": "https://weekly.ascii.jp/elem/000/004/456/4456066/",
+      "color": "saffron",
+      "discord_message_ids": [
+        "1579525737701048451"
+      ]
+    },
+    {
+      "id": "chef-78-guanghua",
+      "name": "Chef 78",
+      "country": "台灣",
+      "area": "台北・中正",
+      "cuisine": "炸物・雞排",
+      "price": "$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-12-07",
+      "location": "台北市中正區市民大道三段8號（光華數位新天地 403 櫃）",
+      "note": "光華商場裡的雞排攤，招牌之一是外酥內嫩的炸雞蛋豆腐；週一、二公休，店名出自貼文帳號簡介。",
+      "verified": true,
+      "source": "https://www.threads.com/@chef__78/post/DgiF0g6mUCi?xmt=AQG0esTO8WPhvKp9XEQbAWZvU910OhaWFZwYDt329MmOkCfUexz4jamqaBTTUtBeLudB8KDq&slof=1",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Chef%2078%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E4%B8%89%E6%AE%B58%E8%99%9F",
+      "image_url": "",
+      "image_credit_url": "",
+      "color": "clay",
+      "discord_message_ids": [
+        "1579352436504535191"
+      ]
+    },
+    {
+      "id": "familymart-hotate-chowder-noodle",
+      "name": "FamilyMart ほたて日和監修 ほたてチャウダー味ヌードル",
+      "country": "日本",
+      "area": "日本・分店待選",
+      "cuisine": "泡麵（干貝濃湯）",
+      "price": "¥",
+      "meal": "全時段",
+      "author": "Obecne🐟🐟🦀🦀",
+      "date": "2026-12-01",
+      "location": "ファミリーマート 日本",
+      "note": "全家 2026-12-01 起販售的杯麵，由秋葉原拉麵店ほたて日和監修，干貝蛤蜊奶油濃湯口味，約 ¥288。",
+      "verified": true,
+      "source": "https://www.threads.com/share/BAElv9-0yW",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E3%83%88%20%E6%97%A5%E6%9C%AC",
+      "image_url": "https://asset.watch.impress.co.jp/img/grw/docs/2159/492/01_l.jpg",
+      "image_credit_url": "https://gourmet.watch.impress.co.jp/docs/news/2159492.html",
+      "color": "ocean",
+      "discord_message_ids": [
+        "1577341388587012128"
+      ]
+    },
+    {
+      "id": "lawson-morinaga-yaki-pudding-ice",
+      "name": "LAWSON 森永の焼プリンアイス",
+      "country": "日本",
+      "area": "日本・分店待選",
+      "cuisine": "冰品甜點",
+      "price": "¥",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-12-02",
+      "location": "LAWSON 日本",
+      "note": "森永燒布丁做成的杯裝冰淇淋，2026-12-01 起在 Lawson 先行販售，約 ¥268，帶焦糖醬；Lawson Store 100 不販售。",
+      "verified": true,
+      "source": "https://www.threads.com/@rainysp_ace/post/DgaSrXwmhLF?xmt=AQG0Aj_04IuHUdBYHQq9gNHqA-9glBRCTDem_4-GiHTdubPx5lzMpFPjRQ77vClHHg2EEgsk&slof=1",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=LAWSON%20%E6%97%A5%E6%9C%AC",
+      "image_url": "https://www.lawson.co.jp/lab/tsuushin/art/__icsFiles/afieldfile/2026/11/26/261201_morinaga_yaki_pudding_ice.jpg",
+      "image_credit_url": "https://www.lawson.co.jp/lab/tsuushin/art/1534385_4659.html",
+      "color": "saffron",
+      "discord_message_ids": [
+        "1577579511728447568"
+      ]
+    },
+    {
+      "id": "mcdonalds-japan-shaka-beef-garlic",
+      "name": "日本麥當勞 シャカシャカポテト ビーフガーリック醤油味",
+      "country": "日本",
+      "area": "日本・分店待選",
+      "cuisine": "速食",
+      "price": "¥",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-12-03",
+      "location": "マクドナルド 日本",
+      "note": "期間限定的搖搖薯條牛肉蒜香醬油調味粉（約到 12 月下旬），薯條或套餐加約 ¥50 即可換購，可能提早售完。",
+      "verified": true,
+      "source": "https://www.threads.com/@lanellennnai/post/DgchQ7-ky1d?xmt=AQG00MsldIP3xVZHqIDf7elpHvZ4SpDw_6CvJiUBBk7r7ckZeSs6pp7MusTWjGhNyHyCL84&slof=1",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%20%E6%97%A5%E6%9C%AC",
+      "image_url": "https://foodfighter.jp/wp-content/uploads/2026/12/e7722b5b5130830d1a2ac107fa8f7c79.jpg",
+      "image_credit_url": "https://foodfighter.jp/mcdonalds-pepper-beef-and-garlic",
+      "color": "saffron",
+      "discord_message_ids": [
+        "1577880902288154677",
+        "1577881039194292307"
+      ]
+    },
+    {
+      "id": "ivoire-pastry-boutique",
+      "name": "Ivoire Pastry Boutique",
+      "country": "越南",
+      "area": "越南・胡志明市",
+      "cuisine": "法式甜點",
+      "price": "$$$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-12-03",
+      "location": "28 Cao Bá Quát, Phường Bến Nghé, Quận 1, Hồ Chí Minh",
+      "note": "歌劇院附近的精緻法式甜點店，以可頌類酥皮點心與提拉米蘇聞名；以當地物價偏貴，週一公休。",
+      "verified": true,
+      "source": "https://www.threads.com/@mokterry/post/DgeeAltGFMM?xmt=AQG0geNRdPmYp2gcuvCQRF4rPB18E3vqXU4OcHNgT7gT7aWEh5_Qb2oN2GiAYYsG9Cl6faFz&slof=1",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Ivoire%20Pastry%20Boutique%2028%20Cao%20B%C3%A1%20Qu%C3%A1t%20Qu%E1%BA%ADn%201%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "image_url": "",
+      "image_credit_url": "",
+      "color": "plum",
+      "discord_message_ids": [
+        "1577934321266728960"
+      ]
+    },
+    {
+      "id": "mcdonalds-japan-beef-stew-pie",
+      "name": "日本麥當勞 とろ～り3種のチーズのビーフシチューパイ",
+      "country": "日本",
+      "area": "日本・分店待選",
+      "cuisine": "速食（派）",
+      "price": "¥",
+      "meal": "全時段",
+      "author": "Obecne🐟🐟🦀🦀",
+      "date": "2026-12-04",
+      "location": "マクドナルド 日本",
+      "note": "日本限定的三種起司燉牛肉派，2026-12-02 起販售到 2027 年 1 月上旬，約 ¥250 起，全日本多數分店都有。",
+      "verified": true,
+      "source": "https://www.threads.com/share/BAUpFVPt5O",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%20%E6%97%A5%E6%9C%AC",
+      "image_url": "https://asset.watch.impress.co.jp/img/grw/docs/2159/410/00_l.jpg",
+      "image_credit_url": "https://gourmet.watch.impress.co.jp/docs/news/2159410.html",
+      "color": "clay",
+      "discord_message_ids": [
+        "1578247769758367786"
+      ]
+    },
+    {
+      "id": "cutlet-spring-thao-dien",
+      "name": "Cutlet Spring 봄돈까스",
+      "country": "越南",
+      "area": "越南・胡志明市",
+      "cuisine": "韓式豬排",
+      "price": "$$",
+      "meal": "全時段",
+      "author": "Obecne🐟🐟🦀🦀",
+      "date": "2026-12-03",
+      "location": "6A Đường Số 9, An Khánh, Thủ Đức, Hồ Chí Minh",
+      "note": "草田區的韓國人經營豬排店，用麵包碎而非一般麵包粉裹粉；午晚分段營業（約 11:00–15:00、17:00–20:30）。",
+      "verified": true,
+      "source": "https://www.instagram.com/share/BAUNU8mRUj",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Cutlet%20Spring%206A%20%C4%90%C6%B0%E1%BB%9Dng%20S%E1%BB%91%209%20An%20Kh%C3%A1nh%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c",
+      "image_url": "https://images.thaodien.app/images/cutlet-spring/google_maps/48d336a9cf63c4bb.png",
+      "image_credit_url": "https://thaodien.app/venue/cutlet-spring",
+      "color": "clay",
+      "discord_message_ids": [
+        "1577994235448262706"
+      ]
+    },
+    {
+      "id": "sanuki-udon-taniya",
+      "name": "讃岐うどん 谷や",
+      "country": "日本",
+      "area": "東京・人形町",
+      "cuisine": "讚岐烏龍麵",
+      "price": "¥",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-12-04",
+      "location": "東京都中央区日本橋人形町2-15-17",
+      "note": "香川出身師傅開的讚岐烏龍麵店，食べログ百名店，可看現場製麵，大中小份同價。",
+      "verified": true,
+      "source": "https://www.instagram.com/reel/Df0_b7HTH_A/?knvt=Y3I3MWJ2bzQxMW03",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E4%BA%BA%E5%BD%A2%E7%94%BA2-15-17",
+      "image_url": "https://media.timeout.com/images/103571956/750/422/image.jpg",
+      "image_credit_url": "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/%E8%B0%B7%E3%82%84",
+      "color": "matcha",
+      "discord_message_ids": [
+        "1578267825397563432"
+      ]
+    },
+    {
+      "id": "premier-mai-tomigaya",
+      "name": "ちょっとよそゆきの朝ごはん プルミエメ",
+      "country": "日本",
+      "area": "東京・富ヶ谷",
+      "cuisine": "早午餐・法式吐司",
+      "price": "¥¥",
+      "meal": "午餐",
+      "author": "Kabifufu",
+      "date": "2026-12-04",
+      "location": "東京都渋谷区富ヶ谷1-6-10 代々木公園ビル2F",
+      "note": "代代木公園旁的早餐咖啡館，吐司在鐵板上煎烤，招牌是鹹食法式吐司，約 ¥2,200，只營業到下午。",
+      "verified": true,
+      "source": "https://www.instagram.com/reel/DerjdQFpvB8/?cnvx=MWdrYmRmOXNpbzlw",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E5%AF%8C%E3%83%B6%E8%B0%B71-6-10%20%E4%BB%A3%E3%80%85%E6%9C%A8%E5%85%AC%E5%9C%92%E3%83%93%E3%83%AB2F",
+      "image_url": "",
+      "image_credit_url": "",
+      "color": "saffron",
+      "discord_message_ids": [
+        "1578268298909585581"
+      ]
+    },
+    {
+      "id": "melt-chocolate-osaka",
+      "name": "Melt Chocolate",
+      "country": "日本",
+      "area": "大阪・南船場",
+      "cuisine": "巧克力・熱可可",
+      "price": "¥",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-12-04",
+      "location": "大阪府大阪市中央区南船場4-7-22 船場NSビル1F",
+      "note": "心齋橋附近的手作巧克力專賣店，招牌是熱巧克力，入選食べログ甜點百名店。",
+      "verified": true,
+      "source": "https://www.instagram.com/reel/DeL8tbxS1PT/?lqvp=MWhlajBwcGNqYXYxZA==",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%97%E8%88%B9%E5%A0%B44-7-22%20%E8%88%B9%E5%A0%B4NS%E3%83%93%E3%83%AB1F",
+      "image_url": "",
+      "image_credit_url": "",
+      "color": "clay",
+      "discord_message_ids": [
+        "1578268489351954482"
+      ]
+    },
+    {
+      "id": "menchirashi-harajuku",
+      "name": "麺散",
+      "country": "日本",
+      "area": "東京・神宮前",
+      "cuisine": "創意烏龍麵",
+      "price": "¥",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-12-04",
+      "location": "東京都渋谷区神宮前6-13-7",
+      "note": "原宿的烏龍麵店，招牌是培根蛋汁烏龍麵（約 ¥1,000），常排隊、用 QR code 登記候位，週二公休。",
+      "verified": true,
+      "source": "https://www.instagram.com/reel/DetplzESSQa/?dmpr=MTY5Ym41NGMyeTdyNQ==",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E7%A5%9E%E5%AE%AE%E5%89%8D6-13-7",
+      "image_url": "https://media.timeout.com/images/106004647/750/422/image.jpg",
+      "image_credit_url": "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/%E9%BA%BA%E6%95%A3",
+      "color": "indigo",
+      "discord_message_ids": [
+        "1578268953866801162"
+      ]
+    },
+    {
+      "id": "conne-nagasaki-dejima",
+      "name": "おでんとお酒 conne",
+      "country": "日本",
+      "area": "長崎・出島",
+      "cuisine": "關東煮・海鮮居酒屋",
+      "price": "¥¥",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-12-04",
+      "location": "長崎県長崎市出島町1-1",
+      "note": "出島一帶的長崎風關東煮與海鮮店，大片生魚料的壽司套餐約 ¥1,980 起；午晚分段營業，週一公休。",
+      "verified": true,
+      "source": "https://www.instagram.com/reel/Ddli5EFydzX/?avpt=bGhqa3ZvNnB3NjQw",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%95%B7%E5%B4%8E%E7%9C%8C%E9%95%B7%E5%B4%8E%E5%B8%82%E5%87%BA%E5%B3%B6%E7%94%BA1-1",
+      "image_url": "https://imgfp.hotp.jp/IMGH/36/21/P049053621/P049053621_480.jpg",
+      "image_credit_url": "https://www.hotpepper.jp/strJ004445439/",
+      "color": "ocean",
+      "discord_message_ids": [
+        "1578271179607773194"
+      ]
+    },
+    {
+      "id": "aidaya-okachimachi",
+      "name": "あいだや",
+      "country": "日本",
+      "area": "東京・上野",
+      "cuisine": "沾麵・和牛飯",
+      "price": "¥¥",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-12-04",
+      "location": "東京都台東区上野6-1-6 御徒町グリーンハイツ101B",
+      "note": "御徒町的沾麵店，可加點桌邊炙燒黑毛和牛飯（套餐約 ¥2,300）；各來源公休日不一，出發前再確認。",
+      "verified": true,
+      "source": "https://www.instagram.com/reel/DgZpSZdKcIj/?lqvp=ZDFpM2lsNGp5c2I0",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E6-1-6%20%E5%BE%A1%E5%BE%92%E7%94%BA%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%8F%E3%82%A4%E3%83%84101B",
+      "image_url": "https://media.timeout.com/images/106063976/750/422/image.jpg",
+      "image_credit_url": "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/aidaya",
+      "color": "indigo",
+      "discord_message_ids": [
+        "1578271404019818600"
+      ]
+    },
+    {
+      "id": "jodou-yakiniku-att",
+      "name": "揪餖燒肉 JODOU",
+      "country": "台灣",
+      "area": "台北・信義",
+      "cuisine": "日式和牛燒肉",
+      "price": "$$$",
+      "meal": "全時段",
+      "author": "Obecne🐟🐟🦀🦀",
+      "date": "2026-12-04",
+      "location": "台北市信義區松壽路12號6F",
+      "note": "ATT 4 FUN 六樓的和牛燒肉，雙人和牛套餐每人約 NT$1,980，建議先訂位。",
+      "verified": true,
+      "source": "https://www.instagram.com/share/BAQhmlqQl8",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%A3%BD%E8%B7%AF12%E8%99%9F6F",
+      "image_url": "https://pic.pimg.tw/eggface45/1681452737-2809179957-g_n.jpg",
+      "image_credit_url": "https://travel.yam.com/article/130493",
+      "color": "clay",
+      "discord_message_ids": [
+        "1578334488222629899"
+      ]
+    },
+    {
+      "id": "denwell-gathering-shilin",
+      "name": "典華雅聚 士林店",
+      "country": "台灣",
+      "area": "台北・士林",
+      "cuisine": "粵式・窯烤烤鴨",
+      "price": "$$$",
+      "meal": "全時段",
+      "author": "Obecne🐟🐟🦀🦀",
+      "date": "2026-12-04",
+      "location": "台北市士林區福華路114號",
+      "note": "芝山站附近的中餐廳，招牌是窯烤櫻桃鴨，平日有六人烤鴨套餐（約 NT$5,280）；午晚分段營業。",
+      "verified": true,
+      "source": "https://www.instagram.com/share/BAYCr12SbE",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%85%B8%E8%8F%AF%E9%9B%85%E8%81%9A%20%E5%A3%AB%E6%9E%97%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E7%A6%8F%E8%8F%AF%E8%B7%AF114%E8%99%9F",
+      "image_url": "",
+      "image_credit_url": "",
+      "color": "plum",
+      "discord_message_ids": [
+        "1578334809686671480"
+      ]
+    },
+    {
+      "id": "cheese-coffee-le-thi-rieng",
+      "name": "Cheese Coffee Lê Thị Riêng",
+      "country": "越南",
+      "area": "越南・胡志明市",
+      "cuisine": "咖啡廳",
+      "price": "$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-11-21",
+      "location": "41 Lê Thị Riêng, Phường Bến Thành, Quận 1, Hồ Chí Minh",
+      "note": "胡志明市設計感咖啡連鎖的黎氏蓮街分店，賣越南咖啡與奶茶（店名有 cheese 但不賣起司飲品）；分店由 IG 地點對應的帳號名稱推論。",
+      "verified": true,
+      "source": "https://cheesecoffee.net/",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Cheese%20Coffee%2041%20L%C3%AA%20Th%E1%BB%8B%20Ri%C3%AAng%20Qu%E1%BA%ADn%201%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "image_url": "",
+      "image_credit_url": "",
+      "color": "saffron",
+      "discord_message_ids": [
+        "1573632851306352741"
+      ]
+    },
+    {
+      "id": "orion-an-rice-cracker",
+      "name": "Orion An 烤米餅（Bánh Gạo Nướng An）",
+      "country": "越南",
+      "area": "越南・分店待選",
+      "cuisine": "伴手禮零食",
+      "price": "$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-11-26",
+      "location": "越南超市（Bách Hóa Xanh、WinMart 等）",
+      "note": "好麗友在越南的烤米餅系列，有焗烤起司馬鈴薯、沙嗲烤魷魚、奶油烤玉米等口味，越南超市就買得到，適合當伴手禮。",
+      "verified": true,
+      "source": "https://www.threads.com/@auy01.21/post/DgK9BE1Eypf?xmt=AQG0wBGRGZjx5m_m0z_KFYzjUnmovi6tT0mDz_WTQVyQe9rQ0IqKfwa3CnuziuBz7zq3RnpD&slof=1",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1ch%20H%C3%B3a%20Xanh%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "image_url": "",
+      "image_credit_url": "",
+      "color": "matcha",
+      "discord_message_ids": [
+        "1575333461009629205"
+      ]
+    },
+    {
+      "id": "mayora-coffee-joy",
+      "name": "Coffee Joy Italian Moment",
+      "country": "越南",
+      "area": "越南・分店待選",
+      "cuisine": "伴手禮零食",
+      "price": "$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-11-26",
+      "location": "越南超市（Bách Hóa Xanh、WinMart 等）",
+      "note": "印尼 Mayora 出的咖啡薄脆餅（義式咖啡口味），越南超市常見，屬同一則越南伴手禮推薦裡的一項。",
+      "verified": true,
+      "source": "https://www.threads.com/@auy01.21/post/DgK9BE1Eypf?xmt=AQG0wBGRGZjx5m_m0z_KFYzjUnmovi6tT0mDz_WTQVyQe9rQ0IqKfwa3CnuziuBz7zq3RnpD&slof=1",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=WinMart%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "image_url": "",
+      "image_credit_url": "",
+      "color": "clay",
+      "discord_message_ids": [
+        "1575333461009629205"
       ]
     }
   ],
