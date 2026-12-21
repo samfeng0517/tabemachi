@@ -1,5 +1,5 @@
 {
-  "processed_message_count": 168,
+  "processed_message_count": 172,
   "restaurants": [
     {
       "id": "bogarts",
@@ -2939,7 +2939,7 @@
       "author": "Kabifufu",
       "date": "2026-11-25",
       "location": "148 Võ Thị Sáu, Hồ Chí Minh",
-      "note": "1958 年開業的家族河粉老店，只賣雞肉與牛肉河粉兩種，獲米其林必比登推薦；出自一篇胡志明美食清單。",
+      "note": "1958 年開業的家族河粉老店，只賣雞肉與牛肉河粉兩種，獲米其林必比登推薦；雞肉河粉可加雞皮、雞內臟等配料，約 06:30–21:00 營業、只收現金。",
       "source": "https://www.threads.com/@1ggfood/post/DgIIGJmAdjQ?xmt=AQG0qSV6nYJyDL8LjS9dISZ1Mf64WYJ69CCpHPk_EP5N8kG1fHvXxTQg6Qh5KAYXxlo4yN0&slof=1",
       "color": "matcha",
       "verified": true,
@@ -2947,7 +2947,8 @@
       "image_url": "",
       "image_credit_url": "",
       "discord_message_ids": [
-        "1574963088287858751"
+        "1574963088287858751",
+        "1583518147296755864"
       ]
     },
     {
@@ -3568,6 +3569,72 @@
       "color": "clay",
       "discord_message_ids": [
         "1575333461009629205"
+      ]
+    },
+    {
+      "id": "greek-zorba-guting",
+      "name": "希臘左巴 古亭店",
+      "country": "台灣",
+      "area": "台北・古亭",
+      "cuisine": "希臘・地中海料理",
+      "price": "$$$",
+      "meal": "全時段",
+      "author": "Sam517",
+      "date": "2026-12-18",
+      "location": "臺北市中正區羅斯福路二段66巷10號",
+      "note": "開業近三十年的希臘料理老店，古亭站附近巷內；招牌有燉牛舌、慢燉羊膝與希臘烤肉捲餅，飯後可點希臘咖啡，約 11:00–21:30 營業。",
+      "verified": true,
+      "source": "https://www.instagram.com/reel/Dg9n46UyZZd/?dmpr=MW93cThzN2Q3NzV5cQ==",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B8%8C%E8%87%98%E5%B7%A6%E5%B7%B4%20%E5%8F%A4%E4%BA%AD%E5%BA%97%20%E8%87%BA%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E7%BE%85%E6%96%AF%E7%A6%8F%E8%B7%AF%E4%BA%8C%E6%AE%B566%E5%B7%B710%E8%99%9F",
+      "image_url": "",
+      "image_credit_url": "",
+      "color": "ocean",
+      "discord_message_ids": [
+        "1583444524519395459"
+      ]
+    },
+    {
+      "id": "mcdonalds-vietnam-choco-dip-cone",
+      "name": "越南麥當勞 巧克力脆殼冰淇淋",
+      "country": "越南",
+      "area": "越南・分店待選",
+      "cuisine": "速食（甜點）",
+      "price": "$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-12-18",
+      "location": "McDonald's 越南",
+      "note": "越南麥當勞的甜筒冰淇淋淋上巧克力醬凝成脆殼，一支約台幣 20 元上下；品項出自短影音，官方菜單未查到對應頁面，分店未定。",
+      "verified": true,
+      "source": "https://www.instagram.com/share/FkeUDEitT",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=McDonald's%20Ho%20Chi%20Minh%20City",
+      "image_url": "",
+      "image_credit_url": "",
+      "color": "saffron",
+      "discord_message_ids": [
+        "1583474286134566964"
+      ]
+    },
+    {
+      "id": "go-hypermarket-vietnam",
+      "name": "GO! 越南量販超市",
+      "country": "越南",
+      "area": "越南・分店待選",
+      "cuisine": "超市・伴手禮採買",
+      "price": "$",
+      "meal": "全時段",
+      "author": "Kabifufu",
+      "date": "2026-12-19",
+      "location": "GO! 越南",
+      "note": "泰國尚泰集團把越南 Big C 量販店改名而來的大型超市，適合一次採買越南零食、泡麵等伴手禮；短影音沒指定分店，分店未定。",
+      "verified": true,
+      "source": "https://www.instagram.com/reels/Df9PCN6N-CG/",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=GO!%20hypermarket%20Vietnam",
+      "image_url": "",
+      "image_credit_url": "https://www.vir.com.vn/big-c-renamed-to-go-and-tops-market-in-vietnam-82932.html",
+      "color": "matcha",
+      "discord_message_ids": [
+        "1583519657527353365"
       ]
     }
   ],
